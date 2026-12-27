@@ -1,0 +1,96 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: ChargedUpdate
+  m_Shader: {fileID: 4800000, guid: cea76d860090985d0a82eea77b51583d, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _FlockGrid:
+        m_Texture: {fileID: 8400008, guid: f8435fe04523255d495ee3917a57c576, type: 2}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SheetTab:
+        m_Texture: {fileID: 8400076, guid: f8435fe04523255d495ee3917a57c576, type: 2}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _StateP:
+        m_Texture: {fileID: 8400082, guid: f8435fe04523255d495ee3917a57c576, type: 2}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _StateV:
+        m_Texture: {fileID: 8400084, guid: f8435fe04523255d495ee3917a57c576, type: 2}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _Caustic: 0
+    - _Center: 0
+    - _ChainEnd: 1
+    - _ChainFrac: 0
+    - _ChainFrame: 0
+    - _ChainJit: 0.04
+    - _ChainShare: 0.25
+    - _Chains: 0
+    - _Count: 1
+    - _DipoleMul: 1
+    - _DipoleStrength: 2000
+    - _Disperse: 0
+    - _Dt: 0.008333334
+    - _Flags: 0
+    - _Flock: 0
+    - _FlockK: 6.5
+    - _Hold: 0
+    - _I: 1
+    - _KillB: 3.4
+    - _Layout: 1
+    - _Oval: 0
+    - _PitchScale: 1
+    - _PuffBurst: 3000
+    - _PuffCount: 0
+    - _PuffHead: 0
+    - _PuffLead: 0
+    - _PuffTicks: 1
+    - _PuffType: 0
+    - _Pulse: 0
+    - _Reset: 0
+    - _RowShare: 0
+    - _Sab: 0
+    - _Seed: 1
+    - _SeedShare: 0.35
+    - _SeedT: 3
+    - _Shared: 0
+    - _SheetOn: 0
+    - _SignGroup: 0
+    - _SimT: 0
+    - _Solver: 0
+    - _StateSplit: 0
+    - _TestInit: 0
+    - _TimeScale: 1
+    - _Turnover: 0
+    m_Colors:
+    - _C0: {r: -2.8, g: 1.05, b: 0, a: 0}
+    - _C1: {r: -0.8, g: 1.05, b: 0, a: 0}
+    - _EC: {r: 3.3, g: 1.15, b: 0, a: 0}
+    - _EN: {r: 0.1797844, g: 0.89892197, b: -0.39952087, a: 0}
+    - _N0: {r: 1, g: 0, b: 0, a: 0}
+    - _N1: {r: 1, g: 0, b: 0, a: 0}
+    - _PuffPos: {r: 0, g: 0, b: 0, a: 0}
+  m_BuildTextureStacks: []

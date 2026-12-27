@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: ChargedAuroraVolume
+  m_Shader: {fileID: 4800000, guid: a99c3481d7058ed673674a5f30e9dede, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 3404
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _ChemTex:
+        m_Texture: {fileID: 8400001, guid: f8435fe04523255d495ee3917a57c576, type: 2}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _PlateNorm:
+        m_Texture: {fileID: 8400071, guid: f8435fe04523255d495ee3917a57c576, type: 2}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _PlateTex:
+        m_Texture: {fileID: 8400068, guid: f8435fe04523255d495ee3917a57c576, type: 2}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _Plate: 0
+    - _PlateGain: 1
+    - _ToneK: 0.5
+    - _ToneMode: 5
+    - _ToneW: 8
+    m_Colors:
+    - _EC: {r: 3.2999997, g: 1.1499999, b: -0, a: 0}
+    - _EN: {r: 0.17978442, g: 0.8989219, b: 0.3995209, a: 0}
+  m_BuildTextureStacks: []

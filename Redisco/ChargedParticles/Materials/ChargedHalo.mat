@@ -1,0 +1,77 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: ChargedHalo
+  m_Shader: {fileID: 4800000, guid: 1d0ec7953f0615e92c48a608bb8df9d2, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 3402
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _ShareTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SheetDen:
+        m_Texture: {fileID: 8400077, guid: f8435fe04523255d495ee3917a57c576, type: 2}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _State:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _StateP:
+        m_Texture: {fileID: 8400082, guid: f8435fe04523255d495ee3917a57c576, type: 2}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _StateV:
+        m_Texture: {fileID: 8400084, guid: f8435fe04523255d495ee3917a57c576, type: 2}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _AurGain: 0.5
+    - _Aurora: 0
+    - _Bright: 1
+    - _CMask: 14
+    - _ChainShare: 0.25
+    - _Chains: 0
+    - _ColorBy: 0
+    - _EarthIn: 0.25
+    - _EarthOut: 1.25
+    - _Flock: 0
+    - _GlowTop: 300
+    - _Lam: 0.012
+    - _Layout: 1
+    - _Oval: 0
+    - _PtGain: 0.32
+    - _PtWorld: 0.018010292
+    - _RedWide: 0
+    - _Shared: 0
+    - _SheetOn: 0
+    - _SignGroup: 0
+    - _StateSplit: 0
+    - _Stria: 0
+    - _StriaM: 0.8
+    - _StriaN: 120
+    m_Colors:
+    - _C0: {r: -2.8, g: 1.0499998, b: -0, a: 0}
+    - _C1: {r: -0.79999995, g: 1.0499998, b: -0, a: 0}
+    - _EC: {r: 3.2999997, g: 1.1499999, b: -0, a: 0}
+    - _EN: {r: 0.17978442, g: 0.8989219, b: 0.3995209, a: 0}
+  m_BuildTextureStacks: []

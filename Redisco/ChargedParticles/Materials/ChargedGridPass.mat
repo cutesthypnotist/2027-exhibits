@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: ChargedGridPass
+  m_Shader: {fileID: 4800000, guid: 33846279c6b80534b5c0cb4cd16910ef, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _CartTex:
+        m_Texture: {fileID: 8400012, guid: f8435fe04523255d495ee3917a57c576, type: 2}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Dep:
+        m_Texture: {fileID: 8400013, guid: f8435fe04523255d495ee3917a57c576, type: 2}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _GridTex:
+        m_Texture: {fileID: 8400010, guid: f8435fe04523255d495ee3917a57c576, type: 2}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Prev:
+        m_Texture: {fileID: 8400009, guid: f8435fe04523255d495ee3917a57c576, type: 2}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _A: 0.0014234781
+    - _BaseMode: 0
+    - _CartCap: 60000
+    - _CartScale: 128
+    - _GridFloor: 0.3
+    - _GridHandT: 0
+    - _GridOn: 0
+    - _Outer: 0
+    - _Sys: 1
+    m_Colors:
+    - _CN: {r: 64, g: 64, b: 64, a: 0}
+    - _GbAx: {r: 1, g: 0, b: 0, a: 0}
+    - _GbMid: {r: -1.8, g: 1.0499998, b: -0, a: 0}
+    - _GeC: {r: 3.2999997, g: 1.1499999, b: -0, a: 0}
+    - _GeN: {r: 0.17978442, g: 0.8989219, b: 0.3995209, a: 0}
+  m_BuildTextureStacks: []
